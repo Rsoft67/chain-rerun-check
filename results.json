@@ -1,0 +1,682 @@
+{
+ "rivers": {
+  "2034": [
+   "Broye, Payerne-Caserne_d'aviation",
+   {
+    "cal": 0.769300064977382,
+    "eval": 0.7254646703913196,
+    "change": {
+     "summer": [
+      -4.7,
+      -9.1,
+      -13.4
+     ],
+     "winter": [
+      -0.5,
+      -2.3,
+      -4.3
+     ]
+    }
+   }
+  ],
+  "2070": [
+   "Emme, Emmenmatt",
+   {
+    "cal": 0.5885917685318043,
+    "eval": 0.6748729843189076,
+    "change": {
+     "summer": [
+      -3.6,
+      -7.1,
+      -10.5
+     ],
+     "winter": [
+      4.9,
+      6.3,
+      6.2
+     ]
+    }
+   }
+  ],
+  "2122": [
+   "Birse, Moutier-La_Charrue",
+   {
+    "cal": 0.12312985861733705,
+    "eval": 0.29097972993418697,
+    "change": {
+     "summer": [
+      -4.8,
+      -9.4,
+      -13.8
+     ],
+     "winter": [
+      1.4,
+      1.1,
+      -0.1
+     ]
+    }
+   }
+  ],
+  "2125": [
+   "Lorze, Frauenthal",
+   {
+    "cal": 0.8382289165595175,
+    "eval": 0.9111757916046945,
+    "change": {
+     "summer": [
+      -3.3,
+      -6.5,
+      -9.7
+     ],
+     "winter": [
+      0.2,
+      -0.8,
+      -2.2
+     ]
+    }
+   }
+  ],
+  "2126": [
+   "Murg, Wängi",
+   {
+    "cal": 0.8092014777054516,
+    "eval": 0.8202271059962877,
+    "change": {
+     "summer": [
+      -4.8,
+      -9.3,
+      -13.7
+     ],
+     "winter": [
+      -2.1,
+      -4.1,
+      -6.3
+     ]
+    }
+   }
+  ],
+  "2132": [
+   "Töss, Neftenbach",
+   {
+    "cal": 0.781832825206327,
+    "eval": 0.796608457663136,
+    "change": {
+     "summer": [
+      -4.7,
+      -9.2,
+      -13.6
+     ],
+     "winter": [
+      -2.0,
+      -4.1,
+      -6.2
+     ]
+    }
+   }
+  ],
+  "2139": [
+   "Rheintaler_Binnenkanal, St._Margrethen",
+   {
+    "cal": 0.4702049753413907,
+    "eval": 0.47472096264035213,
+    "change": {
+     "summer": [
+      -1.3,
+      -2.6,
+      -3.8
+     ],
+     "winter": [
+      2.9,
+      4.4,
+      5.5
+     ]
+    }
+   }
+  ],
+  "2159": [
+   "Gürbe, Belp-Mülimatt",
+   {
+    "cal": 0.8267549305069725,
+    "eval": 0.8109455874518225,
+    "change": {
+     "summer": [
+      -4.5,
+      -8.7,
+      -12.8
+     ],
+     "winter": [
+      4.1,
+      6.3,
+      7.3
+     ]
+    }
+   }
+  ],
+  "2179": [
+   "Sense, Thörishaus-Sensematt",
+   {
+    "cal": 0.6918362319075879,
+    "eval": 0.7039706856642102,
+    "change": {
+     "summer": [
+      -4.2,
+      -8.2,
+      -12.1
+     ],
+     "winter": [
+      3.4,
+      4.4,
+      3.7
+     ]
+    }
+   }
+  ],
+  "2185": [
+   "Plessur, Chur",
+   {
+    "cal": 0.7121797125737553,
+    "eval": 0.6814466748215269,
+    "change": {
+     "summer": [
+      -6.1,
+      -11.7,
+      -16.5
+     ],
+     "winter": [
+      14.7,
+      28.7,
+      40.2
+     ]
+    }
+   }
+  ],
+  "2187": [
+   "Werdenberger_Binnenkanal, Salez",
+   {
+    "cal": 0.7720084414137007,
+    "eval": 0.7454149915366399,
+    "change": {
+     "summer": [
+      -2.1,
+      -4.0,
+      -5.8
+     ],
+     "winter": [
+      6.5,
+      11.5,
+      16.2
+     ]
+    }
+   }
+  ],
+  "2199": [
+   "Wiese, Basel",
+   {
+    "cal": 0.7489035084658937,
+    "eval": 0.7691269797894043,
+    "change": {
+     "summer": [
+      -5.1,
+      -10.0,
+      -14.7
+     ],
+     "winter": [
+      -1.0,
+      -2.3,
+      -3.7
+     ]
+    }
+   }
+  ],
+  "2202": [
+   "Ergolz, Liestal",
+   {
+    "cal": 0.6358217029130292,
+    "eval": 0.7298794061045839,
+    "change": {
+     "summer": [
+      -5.7,
+      -11.1,
+      -16.2
+     ],
+     "winter": [
+      -3.7,
+      -6.9,
+      -10.1
+     ]
+    }
+   }
+  ],
+  "2290": [
+   "Areuse, St-Sulpice",
+   {
+    "cal": 0.7250178654073456,
+    "eval": 0.6528553279935974,
+    "change": {
+     "summer": [
+      -4.1,
+      -8.0,
+      -11.8
+     ],
+     "winter": [
+      14.1,
+      20.4,
+      22.0
+     ]
+    }
+   }
+  ],
+  "2300": [
+   "Minster, Euthal-Rüti",
+   {
+    "cal": 0.8095776704227611,
+    "eval": 0.7789300130135755,
+    "change": {
+     "summer": [
+      -2.1,
+      -4.1,
+      -6.1
+     ],
+     "winter": [
+      21.6,
+      38.8,
+      51.1
+     ]
+    }
+   }
+  ],
+  "2303": [
+   "Thur, Jonschwil-Mühlau",
+   {
+    "cal": 0.8043819748896504,
+    "eval": 0.8241987416275669,
+    "change": {
+     "summer": [
+      -2.6,
+      -5.3,
+      -7.8
+     ],
+     "winter": [
+      10.1,
+      17.8,
+      21.7
+     ]
+    }
+   }
+  ],
+  "2304": [
+   "Ova_dal_Fuorn, Zernez-Punt_la_Drossa",
+   {
+    "cal": 0.7440152580896492,
+    "eval": 0.8231188410934941,
+    "change": {
+     "summer": [
+      -6.5,
+      -11.6,
+      -16.0
+     ],
+     "winter": [
+      6.4,
+      12.7,
+      19.4
+     ]
+    }
+   }
+  ],
+  "2307": [
+   "Suze, Sonceboz",
+   {
+    "cal": 0.8700376893306241,
+    "eval": 0.8347433103781317,
+    "change": {
+     "summer": [
+      -2.6,
+      -5.2,
+      -7.7
+     ],
+     "winter": [
+      8.4,
+      12.3,
+      13.3
+     ]
+    }
+   }
+  ],
+  "2308": [
+   "Goldach, Goldach-Bleiche",
+   {
+    "cal": 0.7640975966241562,
+    "eval": 0.7097601166634357,
+    "change": {
+     "summer": [
+      -3.2,
+      -6.4,
+      -9.4
+     ],
+     "winter": [
+      -1.5,
+      -3.0,
+      -4.5
+     ]
+    }
+   }
+  ],
+  "2321": [
+   "Cassarate, Pregassona",
+   {
+    "cal": 0.5684309287833444,
+    "eval": 0.5242220544508488,
+    "change": {
+     "summer": [
+      -3.2,
+      -6.2,
+      -9.2
+     ],
+     "winter": [
+      6.0,
+      10.4,
+      13.1
+     ]
+    }
+   }
+  ],
+  "2343": [
+   "Langeten, Huttwil-Häberenbad",
+   {
+    "cal": 0.6403160807491435,
+    "eval": 0.64971312071274,
+    "change": {
+     "summer": [
+      -4.6,
+      -9.1,
+      -13.4
+     ],
+     "winter": [
+      -0.4,
+      -1.8,
+      -3.8
+     ]
+    }
+   }
+  ],
+  "2369": [
+   "Mentue, Yvonand-La_Mauguettaz",
+   {
+    "cal": 0.685749497931905,
+    "eval": 0.7489873721316047,
+    "change": {
+     "summer": [
+      -6.2,
+      -12.0,
+      -17.5
+     ],
+     "winter": [
+      -2.8,
+      -5.7,
+      -8.7
+     ]
+    }
+   }
+  ],
+  "2374": [
+   "Necker, Mogelsberg-Aachsäge",
+   {
+    "cal": 0.7712857666672006,
+    "eval": 0.8149002311517788,
+    "change": {
+     "summer": [
+      -2.7,
+      -5.3,
+      -7.9
+     ],
+     "winter": [
+      8.0,
+      11.6,
+      12.4
+     ]
+    }
+   }
+  ],
+  "2386": [
+   "Murg, Frauenfeld",
+   {
+    "cal": 0.7589868961068692,
+    "eval": 0.7910497796866978,
+    "change": {
+     "summer": [
+      -5.3,
+      -10.4,
+      -15.2
+     ],
+     "winter": [
+      -2.7,
+      -5.6,
+      -8.3
+     ]
+    }
+   }
+  ]
+ },
+ "rows": [
+  {
+   "change": "Nothing changed",
+   "steps": 192,
+   "really_different": 0,
+   "ByName": {
+    "ran": 0,
+    "wrong": 0,
+    "seconds": 0.1
+   },
+   "ByDate": {
+    "ran": 0,
+    "wrong": 0,
+    "seconds": 0.1
+   },
+   "ByContent": {
+    "ran": 0,
+    "wrong": 0,
+    "seconds": 0.2
+   }
+  },
+  {
+   "change": "Data file saved again, same numbers",
+   "steps": 192,
+   "really_different": 0,
+   "ByName": {
+    "ran": 0,
+    "wrong": 0,
+    "seconds": 0.1
+   },
+   "ByDate": {
+    "ran": 192,
+    "wrong": 0,
+    "seconds": 30.6
+   },
+   "ByContent": {
+    "ran": 0,
+    "wrong": 0,
+    "seconds": 0.2
+   }
+  },
+  {
+   "change": "Comment and layout of the code changed",
+   "steps": 192,
+   "really_different": 0,
+   "ByName": {
+    "ran": 0,
+    "wrong": 0,
+    "seconds": 0.1
+   },
+   "ByDate": {
+    "ran": 192,
+    "wrong": 0,
+    "seconds": 33.0
+   },
+   "ByContent": {
+    "ran": 0,
+    "wrong": 0,
+    "seconds": 0.2
+   }
+  },
+  {
+   "change": "Evaluation years changed",
+   "steps": 192,
+   "really_different": 24,
+   "ByName": {
+    "ran": 24,
+    "wrong": 0,
+    "seconds": 5.5
+   },
+   "ByDate": {
+    "ran": 192,
+    "wrong": 0,
+    "seconds": 30.7
+   },
+   "ByContent": {
+    "ran": 24,
+    "wrong": 0,
+    "seconds": 5.5
+   }
+  },
+  {
+   "change": "One warming step added",
+   "steps": 216,
+   "really_different": 48,
+   "ByName": {
+    "ran": 48,
+    "wrong": 0,
+    "seconds": 5.6
+   },
+   "ByDate": {
+    "ran": 216,
+    "wrong": 0,
+    "seconds": 46.5
+   },
+   "ByContent": {
+    "ran": 48,
+    "wrong": 0,
+    "seconds": 9.3
+   }
+  },
+  {
+   "change": "Random seed changed",
+   "steps": 192,
+   "really_different": 168,
+   "ByName": {
+    "ran": 168,
+    "wrong": 0,
+    "seconds": 35.5
+   },
+   "ByDate": {
+    "ran": 192,
+    "wrong": 0,
+    "seconds": 34.9
+   },
+   "ByContent": {
+    "ran": 168,
+    "wrong": 0,
+    "seconds": 41.6
+   }
+  },
+  {
+   "change": "One flow value corrected, calibration years",
+   "steps": 192,
+   "really_different": 2,
+   "ByName": {
+    "ran": 0,
+    "wrong": 2,
+    "seconds": 0.1
+   },
+   "ByDate": {
+    "ran": 8,
+    "wrong": 0,
+    "seconds": 1.5
+   },
+   "ByContent": {
+    "ran": 7,
+    "wrong": 0,
+    "seconds": 1.5
+   }
+  },
+  {
+   "change": "One flow value corrected, evaluation years",
+   "steps": 192,
+   "really_different": 2,
+   "ByName": {
+    "ran": 0,
+    "wrong": 2,
+    "seconds": 0.2
+   },
+   "ByDate": {
+    "ran": 8,
+    "wrong": 0,
+    "seconds": 1.4
+   },
+   "ByContent": {
+    "ran": 7,
+    "wrong": 0,
+    "seconds": 1.5
+   }
+  },
+  {
+   "change": "Same correction, file keeps an old date",
+   "steps": 192,
+   "really_different": 2,
+   "ByName": {
+    "ran": 0,
+    "wrong": 2,
+    "seconds": 0.1
+   },
+   "ByDate": {
+    "ran": 0,
+    "wrong": 2,
+    "seconds": 0.1
+   },
+   "ByContent": {
+    "ran": 7,
+    "wrong": 0,
+    "seconds": 1.4
+   }
+  },
+  {
+   "change": "Snow limit changed (a constant)",
+   "steps": 192,
+   "really_different": 167,
+   "ByName": {
+    "ran": 0,
+    "wrong": 167,
+    "seconds": 0.1
+   },
+   "ByDate": {
+    "ran": 192,
+    "wrong": 0,
+    "seconds": 31.1
+   },
+   "ByContent": {
+    "ran": 168,
+    "wrong": 0,
+    "seconds": 30.4
+   }
+  },
+  {
+   "change": "Melt formula changed (a helper function)",
+   "steps": 192,
+   "really_different": 168,
+   "ByName": {
+    "ran": 0,
+    "wrong": 168,
+    "seconds": 0.1
+   },
+   "ByDate": {
+    "ran": 192,
+    "wrong": 0,
+    "seconds": 31.5
+   },
+   "ByContent": {
+    "ran": 168,
+    "wrong": 0,
+    "seconds": 31.5
+   }
+  }
+ ]
+}
